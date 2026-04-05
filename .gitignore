@@ -1,0 +1,7 @@
+Diagrams/
+Files/
+
+*.docx
+~$*.docx
+
+.DS_Store
